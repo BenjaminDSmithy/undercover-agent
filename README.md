@@ -3,6 +3,12 @@
 # Undercover agent
 > **Let's have AI agents write the tests our engineers didn't have the time for.**
 
+> **Fork note.** This is a fork of [MikeVeerman/undercover-agent](https://github.com/MikeVeerman/undercover-agent).
+> Upstream has not merged a change since June 2025. `main` here carries the framework-agnostic
+> rewrite offered upstream as [PR #1](https://github.com/MikeVeerman/undercover-agent/pull/1),
+> which is still open. If that PR lands, this fork goes back to tracking upstream. All credit for
+> the idea and the original implementation belongs to the upstream author.
+
 Software developers know they should write unit tests. Shipping features, however, always seems more important. Over time, technical debt creeps in, and by the time we want to pay it back, we really, really wish we had those tests.
 
 Writing unit tests for an existing codebase usually isn't simple, and it's never cheap.
